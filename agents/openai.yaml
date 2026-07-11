@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hermes Telegram Customizer"
+  short_description: "Customize Hermes Telegram channel behavior safely"
+  default_prompt: "Use $hermes-telegram-customizer to customize a Hermes Agent Telegram channel safely."
